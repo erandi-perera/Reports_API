@@ -1,0 +1,38 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+TestResults/
+*.dbmdl
+*.bak
+*.log
+
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider files
+.idea/
+*.iml
+
+# Auto-generated files
+Generated\ Files/
+
+# NuGet
+*.nupkg
+*.snupkg
+project.lock.json
+artifacts/
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Others
+*.cache
+*.pdb
+*.tmp
+*.swp
