@@ -221,6 +221,9 @@
     <Compile Include="DAL\SolarProgressClarification\BillCycleDao.cs" />
     <Compile Include="DAL\SolarProgressClarification\DetailedDao.cs" />
     <Compile Include="DAL\SolarProgressClarification\SummaryDao.cs" />
+    <Compile Include="DAL\SolarPVConnections\PVBillCycleDao.cs" />
+    <Compile Include="DAL\SolarPVConnections\PVBulkConnectionDao.cs" />
+    <Compile Include="DAL\SolarPVConnections\PVConnectionDao.cs" />
     <Compile Include="DAL\TrialBalanceRepository.cs" />
     <Compile Include="DBAccess\DBConnection.cs" />
     <Compile Include="Global.asax.cs">
@@ -243,6 +246,8 @@
     <Compile Include="Models\SolarInformation\ProvinceBulkModel.cs" />
     <Compile Include="Models\SolarInformation\RegionBulkModel.cs" />
     <Compile Include="Models\SolarInformation\SolarProgressSummaryModel.cs" />
+    <Compile Include="Models\SolarInformation\SolarPVBulkConnectionModel.cs" />
+    <Compile Include="Models\SolarInformation\SolarPVConnectionModel.cs" />
     <Compile Include="Models\TrialBalanceModel.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
